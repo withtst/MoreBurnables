@@ -1,0 +1,21 @@
+{
+    "Sandbox_MoreBurnables": "更多可燃物",
+    "Sandbox_MoreBurnables_Enabled": "启用更多可燃物",
+    "Sandbox_MoreBurnables_Enabled_tooltip": "总开关。关闭后所有扩展失效，恢复原版燃料判定。",
+    "Sandbox_MoreBurnables_FixTaggedFuel": "修复原版已标记燃料",
+    "Sandbox_MoreBurnables_FixTaggedFuel_tooltip": "允许已带原版 IsFireFuel 标签、但因缺少 FabricType 而无法燃烧的物品（棒球帽、文胸、杂志护甲等）。潮湿、穿戴中或收藏的物品仍不可烧。",
+    "Sandbox_MoreBurnables_AllowLeather": "允许皮革与兽皮",
+    "Sandbox_MoreBurnables_AllowLeather_tooltip": "允许干燥的皮革/兽皮衣物、兽皮材料、皮革条、皮包和钱包作为燃料。",
+    "Sandbox_MoreBurnables_AllowFootwear": "允许鞋类",
+    "Sandbox_MoreBurnables_AllowFootwear_tooltip": "允许干燥且未穿着的鞋子、靴子、运动鞋、凉鞋等作为燃料。",
+    "Sandbox_MoreBurnables_AllowPlastic": "允许塑料、橡胶与油布",
+    "Sandbox_MoreBurnables_AllowPlastic_tooltip": "允许部分家用塑料/橡胶制品（马桶刷、各种刷子、塑料管、塑料餐具、油布、雨披等）。游戏未模拟塑料燃烧毒烟。",
+    "Sandbox_MoreBurnables_FuelPercent": "燃料时长（%）",
+    "Sandbox_MoreBurnables_FuelPercent_tooltip": "本模组新增物品的燃料时长倍率；不影响原版可燃物品。100 为默认值。",
+    "Sandbox_MoreBurnables_NoTableChop": "劈柴不需要桌面",
+    "Sandbox_MoreBurnables_NoTableChop_tooltip": "移除 ChopLog 和 ChopLargeBranch（原木/大树枝劈成木柴）的 AnySurfaceCraft（桌面/表面）要求。仍需要原木或大树枝加斧头，光照要求不变。",
+    "Sandbox_MoreBurnables_InstantAddFuel": "添加燃料无读条",
+    "Sandbox_MoreBurnables_InstantAddFuel_tooltip": "把营火和非丙烷炉具的添加燃料计时动作缩短到 1 tick。关闭后恢复原版读条。",
+    "Sandbox_MoreBurnables_BatchAddFuel": "全部添加只做一个动作",
+    "Sandbox_MoreBurnables_BatchAddFuel_tooltip": "“全部添加”某种物品或全部燃料时，用一个计时动作一次性消耗所有能放下的物品，而不是每个物品一个动作。原版多次使用的燃料仍保持按次行为。"
+}

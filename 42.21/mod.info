@@ -1,0 +1,10 @@
+name=More Burnables (更多可燃物)
+id=MoreBurnables
+description=Adds realistic fuel items for campfires, fireplaces and stoves, and fixes fire-fuel tagged items that vanilla refuses to burn. 让更多现实中可燃的物品可用于营火、壁炉和炉灶，并修复原版已标记为燃料却无法添加的物品。
+author=myPZmods
+icon=icon.png
+poster=poster.png
+versionMin=42.21
+versionMax=42.99
+modversion=0.1.0
+zomboidversion=42

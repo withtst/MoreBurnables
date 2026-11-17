@@ -1,0 +1,21 @@
+{
+    "Sandbox_MoreBurnables": "More Burnables",
+    "Sandbox_MoreBurnables_Enabled": "Enable More Burnables",
+    "Sandbox_MoreBurnables_Enabled_tooltip": "Master switch. When off, all additions are disabled and vanilla fuel behavior is restored.",
+    "Sandbox_MoreBurnables_FixTaggedFuel": "Fix vanilla tagged fuels",
+    "Sandbox_MoreBurnables_FixTaggedFuel_tooltip": "Allows items that already have the vanilla IsFireFuel tag to be used even if they have no FabricType (caps, bras, magazine armor, etc.). Wet, equipped or favorite items are still blocked.",
+    "Sandbox_MoreBurnables_AllowLeather": "Allow leather and hide",
+    "Sandbox_MoreBurnables_AllowLeather_tooltip": "Allows dry leather/hide clothing, hides, leather strips, leather bags and wallets to be used as fuel.",
+    "Sandbox_MoreBurnables_AllowFootwear": "Allow footwear",
+    "Sandbox_MoreBurnables_AllowFootwear_tooltip": "Allows shoes, boots, sneakers, sandals and other footwear to be used as fuel when dry and not equipped.",
+    "Sandbox_MoreBurnables_AllowPlastic": "Allow plastic, rubber and tarps",
+    "Sandbox_MoreBurnables_AllowPlastic_tooltip": "Allows selected household plastic/rubber items (toilet brush, brushes, plastic pipe, utensils, tarps, ponchos, etc.). Burning plastic has no toxic smoke in-game.",
+    "Sandbox_MoreBurnables_FuelPercent": "Fuel duration (%)",
+    "Sandbox_MoreBurnables_FuelPercent_tooltip": "Multiplier for fuel duration added by this mod's new items. Vanilla fuel items are not affected. 100 = default.",
+    "Sandbox_MoreBurnables_NoTableChop": "Chop firewood without a table",
+    "Sandbox_MoreBurnables_NoTableChop_tooltip": "Removes the AnySurfaceCraft (table/surface) requirement from ChopLog and ChopLargeBranch. A log/branch and an axe are still required, and the light requirement is unchanged.",
+    "Sandbox_MoreBurnables_InstantAddFuel": "Instant add fuel",
+    "Sandbox_MoreBurnables_InstantAddFuel_tooltip": "Sets the add-fuel timed action to 1 tick for campfires and BBQs. Turn off to restore the vanilla progress bar.",
+    "Sandbox_MoreBurnables_BatchAddFuel": "Batch add-all in one action",
+    "Sandbox_MoreBurnables_BatchAddFuel_tooltip": "When adding all of an item (or all fuel), consumes all fitting items in one timed action instead of one action per item. Multi-use vanilla fuels still use their vanilla per-use behavior."
+}

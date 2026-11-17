@@ -1,0 +1,55 @@
+VERSION = 1,
+
+option MoreBurnables.Enabled
+{
+    type = boolean, default = true,
+    page = MoreBurnables, translation = MoreBurnables_Enabled,
+}
+
+option MoreBurnables.FixTaggedFuel
+{
+    type = boolean, default = true,
+    page = MoreBurnables, translation = MoreBurnables_FixTaggedFuel,
+}
+
+option MoreBurnables.AllowLeather
+{
+    type = boolean, default = true,
+    page = MoreBurnables, translation = MoreBurnables_AllowLeather,
+}
+
+option MoreBurnables.AllowFootwear
+{
+    type = boolean, default = true,
+    page = MoreBurnables, translation = MoreBurnables_AllowFootwear,
+}
+
+option MoreBurnables.AllowPlastic
+{
+    type = boolean, default = true,
+    page = MoreBurnables, translation = MoreBurnables_AllowPlastic,
+}
+
+option MoreBurnables.FuelPercent
+{
+    type = integer, min = 25, max = 300, default = 100,
+    page = MoreBurnables, translation = MoreBurnables_FuelPercent,
+}
+
+option MoreBurnables.NoTableChop
+{
+    type = boolean, default = true,
+    page = MoreBurnables, translation = MoreBurnables_NoTableChop,
+}
+
+option MoreBurnables.InstantAddFuel
+{
+    type = boolean, default = true,
+    page = MoreBurnables, translation = MoreBurnables_InstantAddFuel,
+}
+
+option MoreBurnables.BatchAddFuel
+{
+    type = boolean, default = true,
+    page = MoreBurnables, translation = MoreBurnables_BatchAddFuel,
+}
