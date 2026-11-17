@@ -2,7 +2,7 @@
 
 ![More Burnables poster](poster.png)
 
-Project Zomboid **42.21** mod. It extends the campfire / fireplace / wood stove / BBQ fuel whitelist with items that are realistically combustible, and fixes vanilla items that already carry the `IsFireFuel` tag but are rejected by the fuel filter.
+Project Zomboid **B42** mod, version **0.1.1**, checked on **42.22.2** (revision `3d39148846`). It extends the campfire / fireplace / wood stove / BBQ fuel whitelist with items that are realistically combustible, and fixes vanilla items that already carry the `IsFireFuel` tag but are rejected by the fuel filter.
 
 Let's you burn wooden offcuts, paper bundles, cloth/fabric rolls, leather and hide goods, footwear, wallets, and selected plastic/rubber household items. It also removes the table/surface requirement from the two vanilla firewood-chopping recipes (`ChopLog` and `ChopLargeBranch`) and makes adding fuel instant. No new items, recipes, textures or sounds.
 
@@ -24,7 +24,9 @@ Static analysis of 42.21 item scripts: 5,092 unique items; 1,274 are vanilla fue
 
 Copy the `MoreBurnables` folder into `C:\Users\<you>\Zomboid\mods\MoreBurnables`, enable it in the in-game mod list, and start a new game or load an existing save. Restart the game after changing mod files; Lua and recipe patches are loaded at game boot. The mod writes no `modData` and does not alter save structure; removing it restores vanilla fuel behavior.
 
-Multiplayer: clients need the mod to see the extra fuel options. The server accepts the same add-fuel timed action as vanilla; no new server commands are added.
+Multiplayer: install the mod on the server and every client. Batch item IDs are constructor parameters so B42 network actions can reconstruct the batch on the server. The authority resolves owned items again, checks their current fuel eligibility and capacity, and recomputes fuel before removing the batch. Batches over 1,024 items and multi-use vanilla fuels fall back to the original per-item actions. No new server commands are added.
+
+Version 0.1.1 also makes the master Enabled option restore normal action duration and disable batching, and provides `MoreBurnables.uninstall()` to restore wrapped functions, recipe tags and event registrations for development. Console regression covers the current item catalogue, state restrictions, option fallbacks, both batch action types and invalid/stale requests. Real menu interactions, animations and multiplayer transport have not been tested with a graphical client.
 
 ## Sandbox options / 沙盒选项
 

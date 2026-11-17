@@ -18,6 +18,12 @@ local function patchRecipe(recipe)
     -- recipe's internal categoryTags list. Mutate getModTags() in place.
     local tags = recipe:getModTags()
     if not tags then return false end
+    MB.noSurfaceOriginal = MB.noSurfaceOriginal or {}
+    if not MB.noSurfaceOriginal[recipe] then
+        local saved = {}
+        for i = 0, tags:size() - 1 do saved[#saved + 1] = tostring(tags:get(i)) end
+        MB.noSurfaceOriginal[recipe] = saved
+    end
 
     local hasInHand = false
     local removedSurface = false
@@ -70,6 +76,20 @@ function MB.installNoSurfaceChop()
     if patched > 0 then
         MB.noSurfaceChopInstalled = true
     end
+end
+
+function MB.uninstallNoSurfaceChop()
+    Events.OnGameBoot.Remove(MB.installNoSurfaceChop)
+    Events.OnGameStart.Remove(MB.installNoSurfaceChop)
+    Events.OnServerStarted.Remove(MB.installNoSurfaceChop)
+    for recipe, saved in pairs(MB.noSurfaceOriginal or {}) do
+        local tags = recipe:getModTags()
+        for i = tags:size() - 1, 0, -1 do tags:remove(tags:get(i)) end
+        for _, tag in ipairs(saved) do tags:add(tag) end
+        recipe:setTags(tags)
+    end
+    MB.noSurfaceOriginal = {}
+    MB.noSurfaceChopInstalled = false
 end
 
 Events.OnGameBoot.Add(MB.installNoSurfaceChop)

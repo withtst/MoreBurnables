@@ -4,7 +4,7 @@
 MoreBurnables = MoreBurnables or {}
 local MB = MoreBurnables
 
-MB.version = "0.1.0"
+MB.version = "0.1.1"
 MB.installed = false
 
 local WOOD = {
@@ -386,6 +386,21 @@ function MB.install()
 
     MB.installed = true
     print("[MoreBurnables] v" .. MB.version .. " installed")
+end
+
+function MB.uninstall()
+    Events.OnGameBoot.Remove(MB.install)
+    Events.OnGameStart.Remove(MB.install)
+    Events.OnServerStarted.Remove(MB.install)
+    if MB.uninstallFuelActions then MB.uninstallFuelActions() end
+    if MB.uninstallNoSurfaceChop then MB.uninstallNoSurfaceChop() end
+    if MB.installed then
+        ISCampingMenu.shouldBurn = MB.originalShouldBurn
+        ISCampingMenu.isValidFuel = MB.originalIsValidFuel
+        ISCampingMenu.getFuelDurationForItemInHours = MB.originalDuration
+        ISCampingMenu.getFuelItemUses = MB.originalGetFuelItemUses
+        MB.installed = false
+    end
 end
 
 Events.OnGameBoot.Add(MB.install)
