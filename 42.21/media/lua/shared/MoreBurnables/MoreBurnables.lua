@@ -4,7 +4,7 @@
 MoreBurnables = MoreBurnables or {}
 local MB = MoreBurnables
 
-MB.version = "0.1.1"
+MB.version = "0.1.2"
 MB.installed = false
 
 local WOOD = {

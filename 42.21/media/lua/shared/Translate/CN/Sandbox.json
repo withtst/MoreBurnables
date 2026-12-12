@@ -10,7 +10,7 @@
     "Sandbox_MoreBurnables_AllowFootwear_tooltip": "允许干燥且未穿着的鞋子、靴子、运动鞋、凉鞋等作为燃料。",
     "Sandbox_MoreBurnables_AllowPlastic": "允许塑料、橡胶与油布",
     "Sandbox_MoreBurnables_AllowPlastic_tooltip": "允许部分家用塑料/橡胶制品（马桶刷、各种刷子、塑料管、塑料餐具、油布、雨披等）。游戏未模拟塑料燃烧毒烟。",
-    "Sandbox_MoreBurnables_FuelPercent": "燃料时长（%）",
+    "Sandbox_MoreBurnables_FuelPercent": "燃料时长（%%）",
     "Sandbox_MoreBurnables_FuelPercent_tooltip": "本模组新增物品的燃料时长倍率；不影响原版可燃物品。100 为默认值。",
     "Sandbox_MoreBurnables_NoTableChop": "劈柴不需要桌面",
     "Sandbox_MoreBurnables_NoTableChop_tooltip": "移除 ChopLog 和 ChopLargeBranch（原木/大树枝劈成木柴）的 AnySurfaceCraft（桌面/表面）要求。仍需要原木或大树枝加斧头，光照要求不变。",

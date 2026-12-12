@@ -10,7 +10,7 @@
     "Sandbox_MoreBurnables_AllowFootwear_tooltip": "Allows shoes, boots, sneakers, sandals and other footwear to be used as fuel when dry and not equipped.",
     "Sandbox_MoreBurnables_AllowPlastic": "Allow plastic, rubber and tarps",
     "Sandbox_MoreBurnables_AllowPlastic_tooltip": "Allows selected household plastic/rubber items (toilet brush, brushes, plastic pipe, utensils, tarps, ponchos, etc.). Burning plastic has no toxic smoke in-game.",
-    "Sandbox_MoreBurnables_FuelPercent": "Fuel duration (%)",
+    "Sandbox_MoreBurnables_FuelPercent": "Fuel duration (%%)",
     "Sandbox_MoreBurnables_FuelPercent_tooltip": "Multiplier for fuel duration added by this mod's new items. Vanilla fuel items are not affected. 100 = default.",
     "Sandbox_MoreBurnables_NoTableChop": "Chop firewood without a table",
     "Sandbox_MoreBurnables_NoTableChop_tooltip": "Removes the AnySurfaceCraft (table/surface) requirement from ChopLog and ChopLargeBranch. A log/branch and an axe are still required, and the light requirement is unchanged.",
